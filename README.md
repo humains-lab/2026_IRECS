@@ -1,5 +1,5 @@
 # Automatic selection of primary studies in systematic reviews with evolutionary rule-based classification
-_Supplementary material_ (October 2026)
+_Supplementary material_ (December 2026)
 
 ## Authors
 - José de la Torre-López
