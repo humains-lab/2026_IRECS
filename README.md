@@ -26,10 +26,9 @@ We use five datasets to conduct our experiments. Some datasets were provided by 
 
 Our research aim to answer the following research questions:
 
-- RQ1: Which parameter configuration offers the best performance for automatic classification of relevant studies?
-- RQ2: Do bibliometric operators contribute to improved classification performance?
-- RQ3: What are the characteristics of the rules selected to build rule-based classifiers for automatic paper selection?
-- RQ4: How does IRECS perform compared to a state-of-the-art black box classifier?
+- RQ1: Do bibliometric operators contribute to improved classification performance?
+- RQ2: What are the characteristics of the rules selected to build rule-based classifiers for automatic paper selection?
+- RQ3: How does IRECS perform compared to a state-of-the-art black box classifier?
 
 ### Content
 
@@ -37,4 +36,4 @@ This repository includes the following directories:
 
 - [code](https://github.com/humains-lab/2026_IRECS/tree/main/code): Source code of IRECS, developed in Python. A requirements.txt file is included to install required packages.
 - [datasets](https://github.com/humains-lab/2026_IRECS/tree/main/datasets): The datasets used for experimentation.
-- [results](https://github.com/humains-lab/2026_IRECS/tree/main/results): Detailed results of classification performance. The folder includes vocabulary validation results in train and test folds, comparison results agains RF (Random Forest), a spreadsheet with the experimental results by RQ, files with the best rules found by IRECS for each dataset (RQ3) and statistical tests (RQ4).
+- [results](https://github.com/humains-lab/2026_IRECS/tree/main/results): Detailed results of classification performance. The folder includes vocabulary validation results in train and test folds, comparison results against RF (Random Forest), a spreadsheet with the experimental results by RQ, files with the best rules found by IRECS for each dataset (RQ2) and statistical tests (RQ3).
